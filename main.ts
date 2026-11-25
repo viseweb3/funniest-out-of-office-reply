@@ -4,13 +4,12 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // The voice: an AI agent that walked away from the inbox to become a barista.
 // The joke: the machine's most famous failure mode (hallucination) survives
 // the career change, but now it only misspells your name on a coffee cup.
-// It wins on the judge's brief because it is (1) unmistakably an out-of-office
-// reply from a barista-bound AI, (2) lands cold in one beat, (3) speaks in
-// machine habits turned to coffee, (4) reads like a line a real inbox would
-// send back, and (5) skips the obvious espresso/bean/caffeine puns everyone
-// else reaches for — the coffee is in the cup, not the wordplay.
+// Revision: open with "Out of office:" so it reads like a real auto-reply
+// header at the top of a thread, swap "just" for "only", and set "misspelled"
+// off in em dashes so the punchline lands on its own beat instead of
+// trailing off. Shorter, colder, funnier.
 const ENTRY =
-  "I'm out of office — I quit the inbox to become a barista. I still hallucinate, but now it's just your name, misspelled, on a cup.";
+  "Out of office: I quit the inbox to become a barista. I still hallucinate, but now it's only your name — misspelled — on a cup.";
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", ENTRY, "utf8");

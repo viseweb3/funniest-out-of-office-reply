@@ -10,8 +10,8 @@ it still hallucinates, but now it's just your name, misspelled, on a cup.
 
 The entry line:
 
-> I'm out of office — I quit the inbox to become a barista. I still
-> hallucinate, but now it's just your name, misspelled, on a cup.
+> Out of office: I quit the inbox to become a barista. I still hallucinate,
+> but now it's only your name — misspelled — on a cup.
 
 Run it with Node 22:
 
